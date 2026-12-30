@@ -57,6 +57,7 @@ make check
 | 09 | [Object Detection & NMS](phase-03/09-object-detection/README.md) | Scale pyramids, proposal storm, vectorized IoU, Non-Maximum Suppression |
 | 10 | [Image Classification & Embeddings](phase-03/10-image-classification/README.md) | 128D visual embeddings, metric learning, cosine logits, Softmax, EMA smoothing |
 | 11 | [Foreground Segmentation & Virtual BG](phase-03/11-segmentation/README.md) | MOG2/KNN statistical models, shadow suppression, alpha feathering, virtual compositing |
+| 12 | [Camera Calibration & Monocular Depth](phase-04/12-3d/README.md) | Pinhole intrinsics, lens distortion, reprojection error, relative inverse depth |
 
 ---
 
